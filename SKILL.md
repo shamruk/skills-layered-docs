@@ -20,6 +20,7 @@ down. Detail goes only to the **strange**: what a reader of the code alone would
 | Map | `docs/README.md` | The whole project: what it is, each part in a line or two with a link down. |
 | Part | `docs/features/<part>.md` | One part: what it is for, what must stay true in it, its strange things. |
 | Topic | `docs/features/<part>-<topic>.md` | One strange thing that needs more than a few lines. |
+| Background | `docs/background/<subject>.md` | Rare. No longer current, still very important: how a decision was made. Never the current state. |
 
 A small project may need only the rules file and the map. Steps for operations (set up, release,
 restore) are not a layer; `docs/runbooks/` is a common home.
@@ -65,6 +66,24 @@ project does differently.
 - **Topic page.** Opens with why the thing is strange.
 - A section with nothing to say is left out.
 
+## Background
+
+Most history stays in git and gets no page. A background page is for the rare old fact that is
+still very important and that git alone would not surface: how a decision was made, a road tried
+and left. Most projects have few of these, or none.
+
+- **Kept apart.** The layers above say how things are; this page says how they came to be. Where
+  they disagree, the layers above are right. Nobody keeps it in step with the code.
+- **Marked.** Its first line names it, the subject and when it was written: "Background, 2026-03:
+  why uploads left the queue. Not the current state." These are the only pages with dates.
+- **Linked** only from the line, on a part or topic page, that states the present fact: "No queue:
+  too slow ([background](../background/upload-queue.md))". The rules file and the map do not link
+  to it, so a reader of the upper layers does not land there by accident.
+- **Read** only for a "why was it done this way" question.
+- **Removed** once it no longer matters.
+
+A project that already keeps decision records uses those as this home.
+
 ## Writing
 
 1. **Fewer words.** Caveman talk beats wasted words. Cut what the code says, not a rule or a gap. A
@@ -74,8 +93,9 @@ project does differently.
    goes stale; point at the code instead, with a path or name a reader can search for. Meaning the
    code lacks (what zone 3 is) belongs on the page.
 4. **As it is now.** These pages carry no history or dates; git has them. A choice that still warns
-   ("a queue was tried and removed: too slow") stays, as one line. A file that only grows is a log,
-   not a page.
+   ("a queue was tried and removed: too slow") stays, as one line. The rare history that is very
+   important and needs more than a line goes to a background page, linked from that line. A file
+   that only grows is a log, not a page.
 5. **One place for a fact.** Change it there; elsewhere, link.
 6. **Checked against the code**, not written from memory. A reason for one strange function is a
    comment there; a page is for what spans files.

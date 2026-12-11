@@ -10,6 +10,7 @@ CLAUDE.md / AGENTS.md              what must never break, commands, how to work 
 docs/README.md                     the whole project on one page
 docs/features/<part>.md            one part
 docs/features/<part>-<topic>.md    one strange thing inside a part
+docs/background/<subject>.md       rare: how a very important decision was made
 ```
 
 A reader stops at the first layer that answers the question. Only what the code cannot say gets written
@@ -20,6 +21,8 @@ down, so there is little to go stale.
 ```bash
 git clone https://github.com/shamruk/skills-layered-docs ~/.claude/skills/layered-docs
 ```
+
+Update with `git -C ~/.claude/skills/layered-docs pull --ff-only`.
 
 For another agent, clone into its skills folder.
 

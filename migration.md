@@ -40,6 +40,7 @@ Changing code is a different job; adding or correcting a comment is the usual ex
 | Old docs and code disagree, and the code may be the stale side | The page says what the code does and names the disagreement as a gap; listed for the owner |
 | Steps a person follows | A runbook |
 | A choice that still warns (a road tried and left) | One line on its page |
+| How a very important decision was made, when one line cannot hold it (rare) | A background page, linked from that line |
 | Other history, a decision record, a changelog | Left in place if the project keeps it on purpose (ask if unsure); otherwise dropped |
 | A plan or a to-do | The project's tracker if it has one; otherwise left in place and listed for the owner |
 | A repeat of what the code says | Dropped |
