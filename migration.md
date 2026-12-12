@@ -42,7 +42,8 @@ Changing code is a different job; adding or correcting a comment is the usual ex
 | A choice that still warns (a road tried and left) | One line on its page |
 | How a very important decision was made, when one line cannot hold it (rare) | A background page, linked from that line |
 | Other history, a decision record, a changelog | Left in place if the project keeps it on purpose (ask if unsure); otherwise dropped |
-| A plan or a to-do | The project's tracker if it has one; otherwise left in place and listed for the owner |
+| A to-do | The project's tracker if it has one; otherwise left in place and listed for the owner |
+| Research or a design for something not built, worth keeping | An idea page, linked from the line that states the present fact |
 | A repeat of what the code says | Dropped |
 | A key, password or token | Not carried over. It stays in git history: tell the owner, who may want to replace it |
 

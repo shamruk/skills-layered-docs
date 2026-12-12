@@ -21,6 +21,7 @@ down. Detail goes only to the **strange**: what a reader of the code alone would
 | Part | `docs/features/<part>.md` | One part: what it is for, what must stay true in it, its strange things. |
 | Topic | `docs/features/<part>-<topic>.md` | One strange thing that needs more than a few lines. |
 | Background | `docs/background/<subject>.md` | Rare. No longer current, still very important: how a decision was made. Never the current state. |
+| Ideas | `docs/ideas/<subject>.md` | Rare. Not built, not decided: research or a design worth keeping. Never the current state, never an instruction. |
 
 A small project may need only the rules file and the map. Steps for operations (set up, release,
 restore) are not a layer; `docs/runbooks/` is a common home.
@@ -75,7 +76,7 @@ and left. Most projects have few of these, or none.
 - **Kept apart.** The layers above say how things are; this page says how they came to be. Where
   they disagree, the layers above are right. Nobody keeps it in step with the code.
 - **Marked.** Its first line names it, the subject and when it was written: "Background, 2026-03:
-  why uploads left the queue. Not the current state." These are the only pages with dates.
+  why uploads left the queue. Not the current state." Only these and idea pages carry dates.
 - **Linked** only from the line, on a part or topic page, that states the present fact: "No queue:
   too slow ([background](../background/upload-queue.md))". The rules file and the map do not link
   to it, so a reader of the upper layers does not land there by accident.
@@ -83,6 +84,21 @@ and left. Most projects have few of these, or none.
 - **Removed** once it no longer matters.
 
 A project that already keeps decision records uses those as this home.
+
+## Ideas
+
+Work to do lives in the tracker and gets no page. An idea page is for research or a design that is
+not built, not decided, and too long or too lasting for a task.
+
+- **Kept apart.** The layers above say how things are; this page says what might be. Where they
+  disagree, the layers above are right. Nothing here is to be built until a task says so.
+- **Marked.** Its first line names it, the subject and when it was written: "Idea, 2026-03: codes by
+  WhatsApp. Not built, not decided. Not an instruction."
+- **Linked** from the line, on a part or topic page, that states the present fact: "Codes come by
+  email only ([idea: WhatsApp](../ideas/whatsapp.md))". The rules file does not link to it; the map
+  names the folder once, under "How these docs are written".
+- **Read** only when planning or building that thing.
+- **Removed** once built (its facts move to the part page) or dropped.
 
 ## Writing
 

@@ -11,6 +11,7 @@ docs/README.md                     the whole project on one page
 docs/features/<part>.md            one part
 docs/features/<part>-<topic>.md    one strange thing inside a part
 docs/background/<subject>.md       rare: how a very important decision was made
+docs/ideas/<subject>.md            rare: research or a design, not built, not decided
 ```
 
 A reader stops at the first layer that answers the question. Only what the code cannot say gets written
